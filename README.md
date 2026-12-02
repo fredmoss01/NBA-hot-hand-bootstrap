@@ -62,7 +62,6 @@ The random numbers start from a fixed seed, so the results can be repeated. The 
 2. Analyses 1 to 3 (all shots, k = 1, 2 and 3)
 3. Three-point shots only
 4. Each season on its own
-5. Shot distance after makes and after misses
 
 ## References
 
